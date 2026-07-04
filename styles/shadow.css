@@ -1,0 +1,21 @@
+.blog{
+    background-color: blue;
+    width: 400px;
+    margin: 50px;
+    /* box-shadow: 20px 20px 20px black; */
+    box-shadow: -20px -20px 20px green;
+}
+#header{
+    background-color: aqua;
+    height: 300px;
+}
+#header h1{
+    text-align: center;
+    padding-top: 50px;
+    height: 300px;
+    width: 1500px;
+    background-image: url('../default_photo.png');
+    background-repeat: repeat-x;
+    background-size: cover;
+    background-position: left center;
+}

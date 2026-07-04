@@ -1,0 +1,51 @@
+   /* ol,ul,.simple{
+            background-color: lightblue;
+        }
+        .bold{
+            font-weight: bold;
+        }
+        .red{
+            color: red;
+        }
+        .green{
+            color: green;
+        }
+        .bold{
+            font-weight: 800;
+        }
+        .green.bold{
+            font-size: 2.5rem;
+        }
+        .yellow{
+            color: yellow;
+        }
+        .notbold{
+            font-weight: 400px;
+        }
+        .yellow.notbold{
+            font-size: 2rem;
+        }
+        article > p{
+            color: chartreuse;
+        } */
+        /* article p{
+            color: chartreuse;
+        } */
+         h2{
+            text-align: center;
+            
+         }
+         article{
+            background-color: black;
+         }
+         #second{
+            /* display: none; */
+            visibility: hidden;
+         }
+         span{
+            color: chocolate;
+             display: block; 
+            border: 1px solid green;
+             height: 70px; 
+            width: 50px; 
+         }
